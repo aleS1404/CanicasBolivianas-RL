@@ -1,0 +1,31 @@
+# Entorno virtual
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Checkpoints
+checkpoints/
+
+# Logs
+logs/
+
+# Resultados temporales
+plots/
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# ZIP
+*.zip
+
+#presentado 
+SalazarGisberthAlexandraAR/
+
+#random
+cosasDeConsola/
